@@ -1,0 +1,69 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  color: #0b1220;
+  background: radial-gradient(1200px 600px at 10% -10%, #e2e8f0, transparent 60%),
+    radial-gradient(900px 500px at 90% 10%, #e0f2fe, transparent 55%),
+    #f8fafc;
+}
+
+.dark body {
+  color: #e2e8f0;
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(30, 41, 59, 0.9), transparent 60%),
+    radial-gradient(900px 500px at 90% 10%, rgba(15, 23, 42, 0.9), transparent 55%),
+    #0b1120;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold tracking-wide;
+}
+
+.card {
+  @apply rounded-2xl bg-white shadow-card border border-slate-100;
+}
+
+.card-dark,
+.dark .card {
+  @apply bg-slate-900 border-slate-800 shadow-card-dark;
+}
+
+.input {
+  @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-200;
+}
+
+.dark .input {
+  @apply border-slate-700 bg-slate-900 text-slate-100 placeholder:text-slate-400 focus:border-slate-500 focus:ring-slate-700;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold transition;
+}
+
+.btn-primary {
+  @apply btn bg-ink text-white hover:bg-slate-900 disabled:cursor-not-allowed disabled:bg-slate-400;
+}
+
+.dark .btn-primary {
+  @apply bg-slate-100 text-slate-900 hover:bg-slate-200 disabled:bg-slate-700 disabled:text-slate-400;
+}
+
+.btn-ghost {
+  @apply btn bg-slate-100 text-slate-700 hover:bg-slate-200 disabled:cursor-not-allowed;
+}
+
+.dark .btn-ghost {
+  @apply bg-slate-800 text-slate-200 hover:bg-slate-700;
+}
