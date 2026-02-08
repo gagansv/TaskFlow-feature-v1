@@ -23,6 +23,18 @@ const seedTasks = [
     deadline: new Date(Date.now() + 3 * 24 * 60 * 60 * 1000),
     status: "open",
   },
+  {
+    title: "Develop a mobile app UI/UX for e-commerce platform",
+    payment: 300,
+    deadline: new Date(Date.now() + 7 * 24 * 60 * 60 * 1000),
+    status: "open",
+  },
+  {
+    title: "Implement user authentication system with OAuth",
+    payment: 200,
+    deadline: new Date(Date.now() + 5 * 24 * 60 * 60 * 1000),
+    status: "open",
+  },
 ];
 
 async function run() {
